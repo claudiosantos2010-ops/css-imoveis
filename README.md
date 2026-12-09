@@ -1,6 +1,6 @@
 # CSS Imóveis — site
 
-Site da CSS Imóveis — Claudio Santos, corretor de imóveis no Rio de Janeiro.
+Site da CSS Imóveis — Claudia Santos, corretora de imóveis no Rio de Janeiro.
 Alto padrão, lançamentos e studios para investir na Barra da Tijuca, Zona Sul e Recreio.
 
 Destaque: **LeBleu — Signature Studios**, Av. Bartolomeu Mitre, 204, Leblon,
